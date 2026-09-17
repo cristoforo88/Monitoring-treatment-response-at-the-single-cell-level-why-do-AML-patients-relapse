@@ -1,0 +1,50 @@
+RStudio Server runtime captured 2026-09-15
+
+Operating system inside container:
+Ubuntu 24.04.3 LTS (Noble)
+
+R executable:
+/home/clonevo-cgrasso/virtual_envs/r_env_4.5.2/bin/R
+
+/etc/rstudio/rserver.conf:
+rsession-which-r=/home/clonevo-cgrasso/virtual_envs/r_env_4.5.2/bin/R
+rsession-ld-library-path=/home/clonevo-cgrasso/virtual_envs/r_env_4.5.2/lib
+
+RStudio Server launch:
+rserver \
+  --auth-none=1 \
+  --www-address=0.0.0.0 \
+  --www-port 9091 \
+  --server-user clonevo-cgrasso \
+  --server-data-dir /home/clonevo-cgrasso/images/rstudio-server \
+  --secure-cookie-key-file /home/clonevo-cgrasso/images/rstudio-server/secure-cookie-key \
+  --database-config-file /home/clonevo-cgrasso/images/rstudio-server/db-config.conf \
+  --rsession-memory-limit=0
+
+Native library path observed:
+LD_LIBRARY_PATH=/home/clonevo-cgrasso/virtual_envs/r_env_4.5.2/lib:/home/clonevo-cgrasso/virtual_envs/r_env_4.5.2/lib/R/lib
+
+Mounted persistent storage:
+/home/clonevo-cgrasso
+/project/clonevo
+
+Apptainer container:
+  /project/clonevo/Data/cgrasso/images/rocker_rstudio_sandbox_4.5.2
+
+Apptainer container name:
+  rocker_rstudio_sandbox_4.5.2
+
+Apptainer command:
+  shell
+
+Bind mounts:
+  /project/clonevo
+  /home/clonevo-cgrasso
+  /scratch
+
+TMPDIR:
+  /home/clonevo-cgrasso/images/tmp
+
+Relevant captured environment:
+  APPTAINER_BIND=/project/clonevo,/home/clonevo-cgrasso,/scratch
+  APPTAINER_CONTAINER=/project/clonevo/Data/cgrasso/images/rocker_rstudio_sandbox_4.5.2

@@ -1,0 +1,14 @@
+# renv installed package library
+renv/library/
+
+# renv temporary installation/staging files
+renv/staging/
+
+# renv local/cache directories if generated
+renv/local/
+renv/cellar/
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
